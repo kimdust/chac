@@ -1,0 +1,48 @@
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/assets/fonts/SS-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 500;
+  src: url('/assets/fonts/SS-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/assets/fonts/SS-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 800;
+  src: url('/assets/fonts/SS-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 300;
+  src: url('/assets/fonts/SS-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 200;
+  src: url('/assets/fonts/SS-Ultralight.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Samsung-brand';
+  font-style: normal;
+  font-weight: 900;
+  src: url('/assets/fonts/SS-Heavy.ttf') format('truetype');
+}
